@@ -1,0 +1,34 @@
+stackbitVersion: "0.3.133"
+
+site:
+  name: my-portfolio
+  domain: localhost
+
+content:
+  sources:
+    - type: filesystem
+      path: content/posts
+      url_prefix: /blog
+      models:
+        - name: post
+          type: markdown
+          folder: content/posts
+          url: /blog/{slug}
+
+    - type: filesystem
+      path: content/projects.yaml
+      url_prefix: /projects
+      models:
+        - name: projects
+          type: yaml
+          file: content/projects.yaml
+          url: /projects
+
+    - type: filesystem
+      path: content/cv.yaml
+      url_prefix: /cv
+      models:
+        - name: cv
+          type: yaml
+          file: content/cv.yaml
+          url: /cv

@@ -1,0 +1,7 @@
+- name: Portfolio Website
+  description: A personal site built with Next.js, Tailwind, and Netlify CMS.
+  url: https://yoursite.netlify.app
+
+- name: Finance Calculator
+  description: A React-based tool for simulating financial models.
+  url: https://github.com/yourusername/finance-calculator

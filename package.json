@@ -13,13 +13,18 @@
         "blobshape": "^1.0.0",
         "bright": "^0.8.5",
         "decap-cms": "^3.8.3",
+        "gray-matter": "^4.0.3",
         "markdown-to-jsx": "^7.4.5",
         "next": "15.4.6",
         "react": "18.3.1",
         "react-dom": "18.3.1",
-        "unique-names-generator": "^4.7.1"
+        "unique-names-generator": "^4.7.1",
+        "yaml": "^2.8.1"
     },
     "devDependencies": {
+        "@stackbit/cli": "^0.2.28",
+        "@stackbit/sdk": "^0.2.32",
+        "@stackbit/types": "^2.1.14",
         "@tailwindcss/postcss": "^4.0.15",
         "eslint": "8.57.1",
         "eslint-config-next": "15.4.6",

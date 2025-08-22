@@ -37,6 +37,15 @@ export function Header() {
             >
                 <Image src={githubLogo} alt="GitHub logo" className="w-7" />
             </Link>
+             <Link href="/blog" className="hover:underline">
+            Blog
+            </Link>
+            <Link href="/projects" className="hover:underline">
+            Projects
+            </Link>
+            <Link href="/cv" className="hover:underline">
+            CV
+            </Link>
         </nav>
     );
 }
